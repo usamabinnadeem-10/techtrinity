@@ -136,7 +136,7 @@ describe("buyer summary & CTA (TT-09)", () => {
       }
     }
     expect(getCaseStudy("tappyio")!.relatedCta.href).toBe(
-      "/contact?service=operations#message",
+      "/contact?service=development#message",
     );
     expect(getCaseStudy("hirecinch")!.relatedCta.href).toBe("/services/mvp-development");
     expect(getCaseStudy("xenia")!.relatedCta.href).toBe("/services/mvp-development");

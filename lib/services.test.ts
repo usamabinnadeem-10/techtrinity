@@ -3,7 +3,8 @@ import { BUYER_FAQ, SERVICE_INTENTS } from "@/lib/offer";
 import {
   getAllServiceSlugs,
   getServiceFaqs,
-  getServicesByTier,
+  getServicesByPillar,
+  PILLARS,
   SERVICE_DETAILS,
   serviceMetaTitle,
 } from "@/lib/services";
@@ -20,25 +21,36 @@ describe("service catalogue", () => {
         "ai-workflow-automation",
         "mvp-development",
         "business-websites",
+        "staff-augmentation",
       ]),
     );
   });
 
-  test("orders primary engagements per the buying path", () => {
-    expect(getServicesByTier("primary").map((s) => s.slug)).toEqual([
+  test("leads with AI & automation, then development, then staff augmentation", () => {
+    expect(PILLARS.map((p) => p.id)).toEqual(["ai", "development", "staff"]);
+    expect(SERVICE_DETAILS[0].slug).toBe("ai-workflow-automation");
+    expect(getServicesByPillar("ai").map((s) => s.slug)).toEqual([
+      "ai-workflow-automation",
       "workflow-assessment",
-      "build-only",
-      "product-sprint",
       "growth-retainer",
     ]);
-    expect(getServicesByTier("audit").map((s) => s.slug)).toEqual([
-      "technical-audit",
-    ]);
-    expect(getServicesByTier("secondary").map((s) => s.slug)).toEqual([
-      "ai-workflow-automation",
+    expect(getServicesByPillar("development").map((s) => s.slug)).toEqual([
+      "product-sprint",
+      "build-only",
       "mvp-development",
       "business-websites",
+      "technical-audit",
     ]);
+    expect(getServicesByPillar("staff").map((s) => s.slug)).toEqual([
+      "staff-augmentation",
+    ]);
+  });
+
+  test("every pillar links to one of its own services", () => {
+    for (const pillar of PILLARS) {
+      const slugs = getServicesByPillar(pillar.id).map((s) => `/services/${s.slug}`);
+      expect(slugs).toContain(pillar.href);
+    }
   });
 
   test("slugs and page titles are unique", () => {

@@ -14,8 +14,8 @@ export function AboutCTA() {
         <div data-reveal className="mx-auto max-w-[760px] text-center">
           <EditorialLabel>Let&apos;s Talk</EditorialLabel>
           <h2 className="mt-3.5 mb-7 font-display text-[clamp(38px,5.2vw,76px)] font-black leading-[0.96] tracking-[-0.04em]">
-            Want a team that understands the operational mess{" "}
-            <em className="italic text-primary">before writing code?</em>
+            Want a team that understands the work{" "}
+            <em className="italic text-primary">before automating it?</em>
           </h2>
           <p className="mb-12 text-[17px] font-light leading-[1.75] text-muted">
             {PRIMARY_CTA_HELPER} We&apos;ll tell you honestly whether

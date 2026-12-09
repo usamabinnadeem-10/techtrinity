@@ -14,8 +14,8 @@ export function ContactHeader() {
           Start a <em className="italic text-primary">conversation.</em>
         </h1>
         <p className="mx-auto mt-7 max-w-[500px] text-[16px] font-light leading-[1.7] text-muted">
-          Tell us what you&apos;d like to improve or build. {RESPONSE_PROMISE}{" "}
-          Or skip the form and book a free 30-minute workflow review.
+          Tell us what you&apos;d like to automate or build. {RESPONSE_PROMISE}{" "}
+          Or skip the form and book a free 30-minute automation call.
         </p>
         <nav
           aria-label="Contact options"

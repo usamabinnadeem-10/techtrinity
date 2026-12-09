@@ -23,105 +23,145 @@ export type UseCase = {
 
 export const USE_CASES: UseCase[] = [
   {
-    slug: "inventory-accuracy",
+    slug: "lead-and-enquiry-handling",
     num: "01",
-    cardTitle: "Inventory Accuracy",
+    cardTitle: "Lead & Enquiry Handling",
     cardBlurb:
-      "Stock movements, transfers, adjustments, and availability your team can actually trust.",
-    metaTitle: "Inventory Accuracy Software for Wholesale & Distribution Teams",
+      "Every enquiry read, qualified, and routed in minutes — not whenever someone gets to the inbox.",
+    metaTitle: "AI Lead Qualification & Enquiry Automation",
     metaDescription:
-      "Custom inventory systems that track stock movements, warehouse transfers, adjustments, and availability across the way your business actually works.",
-    heroLead: "Stock numbers your team can",
-    heroEmphasis: "actually trust.",
+      "AI agents that read incoming enquiries, collect missing details, qualify leads, and route them to the right person or CRM stage — with staff handling commitments.",
+    heroLead: "Answer every enquiry",
+    heroEmphasis: "while it's still warm.",
     subhead:
-      "We build inventory systems that track stock movements, warehouse transfers, adjustments, and availability across the way your business actually works.",
-    problemHeadline: "Where spreadsheets stop working.",
+      "We build AI agents that read incoming enquiries from email, forms, and chat, collect what's missing, qualify them, and route them to the right person — so nobody waits on an inbox.",
+    problemHeadline: "When leads wait for someone to have time.",
     problemBullets: [
-      "Stock counts live in multiple spreadsheets.",
-      "Sales and warehouse teams do not see the same availability.",
-      "Adjustments are made without clear accountability.",
-      "Reports become stale before decisions are made.",
+      "Enquiries sit in shared inboxes until someone reads them.",
+      "The same qualifying questions get asked by hand every time.",
+      "Details are copied from emails into the CRM manually.",
+      "Good leads go cold while poor fits take up sales time.",
     ],
     buildHeadline: "What we build.",
     buildItems: [
-      "Stock movement ledger",
-      "Location-level availability",
-      "Transfer workflows",
-      "Adjustment approval",
-      "Product/SKU search",
-      "Audit trail",
-      "Owner dashboard",
+      "Enquiry intake across email, forms, and chat",
+      "Automatic qualification against your criteria",
+      "Follow-up questions for missing details",
+      "Routing to the right person or CRM stage",
+      "Draft replies for staff to approve",
+      "CRM updates without copy and paste",
+      "Response-time and routing reports",
     ],
     outcome:
-      "One trusted view of stock — so sales, warehouse, and admin teams stop arguing about what's actually available.",
+      "Every enquiry acknowledged, qualified, and in the right hands quickly — with your team deciding what gets promised.",
   },
   {
-    slug: "manual-reporting",
+    slug: "document-processing",
     num: "02",
-    cardTitle: "Manual Reporting",
+    cardTitle: "Document Processing",
     cardBlurb:
-      "Owner-ready dashboards built around the questions you actually ask — without the weekly spreadsheet chase.",
-    metaTitle: "Custom Reporting Dashboards for Inventory-Heavy Businesses",
+      "Invoices, orders, forms, and contracts read and entered into your systems without retyping.",
+    metaTitle: "AI Document Processing & Data Entry Automation",
     metaDescription:
-      "Custom dashboards and reports built around the questions owners actually ask — stock, sales, purchases, margins, receivables, and branch performance.",
+      "Automation that extracts data from invoices, purchase orders, forms, and contracts and enters it into your systems, with low-confidence fields flagged for review.",
+    heroLead: "Stop retyping",
+    heroEmphasis: "what's already written down.",
+    subhead:
+      "We build automations that read invoices, orders, forms, and contracts, extract the data you need, check it, and enter it into the right system — flagging anything uncertain for a person.",
+    problemHeadline: "When data entry eats the week.",
+    problemBullets: [
+      "Staff retype details from PDFs and emails into other systems.",
+      "Typos and missed fields cause problems further down the line.",
+      "Documents arrive in many layouts, so templates keep breaking.",
+      "Processing backs up whenever volume spikes or someone is away.",
+    ],
+    buildHeadline: "What we build.",
+    buildItems: [
+      "Extraction from PDFs, scans, and emails",
+      "Validation against your records",
+      "Confidence checks with human review",
+      "Entry into your accounting, CRM, or ERP",
+      "Exception queues for staff",
+      "An audit trail of every document",
+      "Throughput and correction-rate reports",
+    ],
+    outcome:
+      "Documents processed in minutes instead of hours — with a person checking only the fields that need checking.",
+  },
+  {
+    slug: "customer-support-automation",
+    num: "03",
+    cardTitle: "Customer Support",
+    cardBlurb:
+      "Routine questions answered from your own knowledge and records, with people handling the rest.",
+    metaTitle: "AI Customer Support Automation",
+    metaDescription:
+      "AI support assistants that answer routine customer questions from your own knowledge base and records, draft replies, and escalate sensitive requests to your team.",
+    heroLead: "Answer routine questions",
+    heroEmphasis: "without the queue.",
+    subhead:
+      "We build AI support assistants that answer routine questions from your own knowledge base and records, draft replies for the rest, and hand sensitive or uncertain requests to a person.",
+    problemHeadline: "When the same questions fill the queue.",
+    problemBullets: [
+      "Most tickets ask the same handful of questions.",
+      "Customers wait for answers that already exist somewhere.",
+      "Staff look up order or account status by hand.",
+      "Complex issues wait behind simple ones.",
+    ],
+    buildHeadline: "What we build.",
+    buildItems: [
+      "Answers grounded in your own knowledge base",
+      "Permitted lookups of order or account status",
+      "Draft replies for staff to approve",
+      "Escalation rules for sensitive requests",
+      "Hand-off with full context to a person",
+      "Support across email, chat, and messaging",
+      "Resolution and escalation reporting",
+    ],
+    outcome:
+      "Routine questions answered quickly and correctly — so your team spends its time on the conversations that need a person.",
+  },
+  {
+    slug: "reporting-automation",
+    num: "04",
+    cardTitle: "Reporting Automation",
+    cardBlurb:
+      "The reports and summaries you need, pulled together and delivered automatically — without the weekly spreadsheet chase.",
+    metaTitle: "Automated Reporting & AI Summaries",
+    metaDescription:
+      "Automated reports and dashboards that pull numbers from several systems, reconcile them, and deliver plain-language summaries on a schedule.",
     heroLead: "Reports without the",
     heroEmphasis: "weekly spreadsheet chase.",
     subhead:
-      "We build dashboards and reports around the questions owners actually ask — stock, sales, purchases, margins, receivables, and branch performance.",
+      "We automate the reports your team builds by hand — pulling numbers from several systems, reconciling them, and delivering dashboards and plain-language summaries on a schedule.",
     problemHeadline: "When reporting eats half a day.",
     problemBullets: [
       "Someone has to export, clean, and reconcile numbers by hand.",
       "Reports are stale by the time decisions get made.",
       "Each tool tells a slightly different story.",
-      "Owners wait on staff to answer simple questions.",
+      "Leaders wait on staff to answer simple questions.",
     ],
     buildHeadline: "What we build.",
     buildItems: [
-      "Owner dashboards",
-      "Product/category performance",
-      "P&L summaries",
-      "Branch reports",
-      "Purchase/sale trends",
-      "PDF export where needed",
-      "Drill-down to source transactions",
+      "Data pulled from each system automatically",
+      "Reconciliation and consistency checks",
+      "Dashboards around the questions you ask",
+      "Scheduled reports by email or chat",
+      "AI-written summaries of what changed",
+      "Ask-your-data assistants",
+      "Drill-down to source records",
     ],
     outcome:
-      "The numbers an owner needs, on demand — reconciled automatically and traceable back to the underlying transactions.",
-  },
-  {
-    slug: "order-workflows",
-    num: "03",
-    cardTitle: "Order Workflows",
-    cardBlurb:
-      "Order status that everyone can see — sales, picking, dispatch, and backorders in one place.",
-    metaTitle: "Custom Order Workflow Software for Wholesale & Distribution",
-    metaDescription:
-      "Custom order workflows for sales, warehouse, picking, dispatch, backorders, and notes — so everyone can see what needs to happen next.",
-    heroLead: "Keep orders moving without losing status in",
-    heroEmphasis: "email and spreadsheets.",
-    subhead:
-      "We build order workflows for sales, warehouse, picking, dispatch, backorders, and notes — so everyone can see what needs to happen next.",
-    problemHeadline: "When order status lives in someone's memory.",
-    problemBullets: [
-      "Order status is spread across email, spreadsheets, and warehouse notes.",
-      "Nobody is sure what has shipped and what is waiting.",
-      "Backorders slip through the cracks.",
-      "Handoffs between sales and warehouse lose information.",
-    ],
-    buildHeadline: "What we build.",
-    buildItems: [
-      "Order status pipeline",
-      "Picking/packing views",
-      "Backorder tracking",
-      "Dispatch notes",
-      "Customer/order history",
-      "Internal comments",
-      "Role-based access",
-    ],
-    outcome:
-      "A single order pipeline everyone can see — so nothing stalls between sales, the warehouse, and dispatch.",
+      "The numbers you need, on time and in one place — reconciled automatically and traceable back to the source.",
   },
 ];
+
+/** Retired use-case slugs (pre-pivot) and where they now point. */
+export const RETIRED_USE_CASE_REDIRECTS: Record<string, string> = {
+  "inventory-accuracy": "/use-cases",
+  "manual-reporting": "/use-cases/reporting-automation",
+  "order-workflows": "/use-cases",
+};
 
 export function getUseCase(slug: string): UseCase | undefined {
   return USE_CASES.find((useCase) => useCase.slug === slug);

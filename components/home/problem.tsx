@@ -4,20 +4,20 @@ type Problem = { title: string; body: string };
 
 const PROBLEMS: Problem[] = [
   {
-    title: "Orders typed in twice",
-    body: "The same order is re-entered from email or WhatsApp into a spreadsheet, then again into accounting — and each copy is a chance for a mistake.",
+    title: "The same data, typed in twice",
+    body: "Details arrive by email, form, or document, then get copied into a spreadsheet, then again into another system — and every copy is a chance for a mistake.",
   },
   {
-    title: "Stock nobody fully trusts",
-    body: "Sales, warehouse, and admin each have a different view of what is available, so someone has to check before every promise to a customer.",
+    title: "Enquiries that wait for a person",
+    body: "Leads and customer questions sit in an inbox until someone has time to read, qualify, and route them, and the fastest competitor gets there first.",
   },
   {
     title: "Reports built by hand",
-    body: "Someone exports, cleans, and reconciles numbers before the owner can make a decision — and by then they are already out of date.",
+    body: "Someone exports, cleans, and reconciles numbers from several tools before anyone can make a decision — and by then they are already out of date.",
   },
   {
-    title: "Handoffs that fall through the gaps",
-    body: "Order status moves between sales, warehouse, and dispatch through messages, notes, and memory, so work stalls without anyone noticing.",
+    title: "Skilled people doing routine work",
+    body: "Your best people spend hours on lookups, follow-ups, and status updates that follow the same pattern every time, instead of the work only they can do.",
   },
 ];
 
@@ -29,14 +29,15 @@ export function Problem() {
           <div>
             <EditorialLabel>Sound familiar?</EditorialLabel>
             <h2 className="mt-4 font-display text-[clamp(32px,3.8vw,56px)] font-bold leading-[1.08] tracking-[-0.025em]">
-              Spreadsheets made sense.{" "}
-              <em className="italic text-primary">Until they didn&apos;t.</em>
+              Busy work grows.{" "}
+              <em className="italic text-primary">Your team doesn&apos;t.</em>
             </h2>
           </div>
           <p className="text-[17px] font-light leading-[1.8] text-muted">
-            Most operations don&apos;t break all at once. The same few manual
+            Most teams don&apos;t notice it all at once. The same few manual
             steps just cost a little more time — and create a few more mistakes
-            — every month the business grows.
+            — every month the business grows. That&apos;s the work AI and
+            automation should be doing.
           </p>
         </div>
 

@@ -2,20 +2,20 @@ import Link from "next/link";
 import { EditorialLabel } from "@/components/home/label";
 
 const GOOD_FIT = [
-  `Your operation has grown past what spreadsheets can manage`,
-  `Stock, orders, purchasing, or reports are split across too many places`,
-  `The owner or ops team cannot fully trust the numbers`,
-  `You want software built around your workflow, not a SaaS template`,
-  `You need something simple enough that warehouse/admin staff will actually use it`,
+  `Your team repeats the same manual steps every day or week`,
+  `Work is copied between inboxes, documents, spreadsheets, and systems`,
+  `You want AI to take on real work, not just a chatbot on your website`,
+  `You need someone to tell you honestly where AI won't help`,
+  `You have real examples of the work for us to test against`,
   `You're the decision-maker or can bring the decision-maker into the process`,
 ];
 
 const BAD_FIT = [
-  `A standard SaaS tool already fits your workflow well`,
-  `There's no real operational friction yet`,
+  `An off-the-shelf tool already does the job well`,
+  `You want AI for its own sake, without a task it should improve`,
   `You only want the cheapest developer`,
-  `You need a rushed two-week build for a complex workflow`,
-  `You cannot give access to the people who actually run the process`,
+  `You need a rushed two-week build for something complex`,
+  `You cannot give access to the people who actually do the work`,
 ];
 
 export function ServicesFit() {
@@ -24,26 +24,26 @@ export function ServicesFit() {
       <div className="mx-auto max-w-[1240px] px-6 md:px-12">
         <div className="grid items-start gap-14 md:grid-cols-[5fr_7fr] md:gap-20">
           <div data-reveal>
-            <EditorialLabel>Right Fit · Operations</EditorialLabel>
+            <EditorialLabel>Right Fit</EditorialLabel>
             <h2 className="mt-4 font-display text-[clamp(32px,3.6vw,54px)] font-bold leading-[1.05] tracking-[-0.025em]">
               We&apos;re selective about{" "}
               <em className="italic text-primary">who we work with.</em>
             </h2>
             <p className="mt-6 max-w-[440px] text-[15px] font-light leading-[1.75] text-muted">
-              These criteria apply to our operations engagements. Building a
-              B2B product instead? See{" "}
+              These criteria apply to our AI &amp; automation and custom
+              software engagements. Building a B2B product instead? See{" "}
               <Link
                 href="/services/mvp-development"
                 className="border-b border-border pb-0.5 text-foreground transition-colors hover:border-primary hover:text-primary"
               >
                 MVP development
               </Link>
-              . Need a business website? See{" "}
+              . Need engineers inside your own team? See{" "}
               <Link
-                href="/services/business-websites"
+                href="/services/staff-augmentation"
                 className="border-b border-border pb-0.5 text-foreground transition-colors hover:border-primary hover:text-primary"
               >
-                business websites
+                staff augmentation
               </Link>
               .
             </p>

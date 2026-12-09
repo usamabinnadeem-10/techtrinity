@@ -22,7 +22,7 @@ type Props = {
 const SECTION = "service_detail_cta";
 
 const DEFAULT_BODY =
-  "Book a free 30-minute workflow review. We’ll learn how your operation runs today and tell you honestly whether custom software is the right next step.";
+  "Book a free 30-minute call. We’ll learn how the work runs today and tell you honestly whether AI, automation, custom software, or no change at all is the right next step.";
 
 export function ServiceDetailCTA({ prompt, label, intent, primary, body }: Props) {
   const book = {

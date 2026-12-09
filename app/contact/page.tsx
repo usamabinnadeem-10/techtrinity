@@ -12,12 +12,12 @@ import { breadcrumbSchema, JsonLd } from "@/lib/site";
 export const metadata: Metadata = {
   title: { absolute: "Contact TechTrinity — Book a Call or Send a Message" },
   description:
-    "Tell us what you'd like to improve or build, or book a free 30-minute workflow review with the TechTrinity team. We aim to reply within one business day.",
+    "Tell us what you'd like to automate or build, or book a free 30-minute automation call with the TechTrinity team. We aim to reply within one business day.",
   alternates: { canonical: "/contact" },
   openGraph: {
     title: "Contact TechTrinity — Book a Call or Send a Message",
     description:
-      "Tell us what you'd like to improve or build, or book a free 30-minute workflow review with the TechTrinity team. We aim to reply within one business day.",
+      "Tell us what you'd like to automate or build, or book a free 30-minute automation call with the TechTrinity team. We aim to reply within one business day.",
     url: "/contact",
     type: "website",
   },
@@ -61,14 +61,14 @@ export default function ContactPage() {
             >
               <h2 id="book-heading" className="mb-6">
                 <EditorialLabel tone="primary" className="block">
-                  Book a Workflow Review
+                  Book a Free Automation Call
                 </EditorialLabel>
               </h2>
               <p className="mb-7 max-w-[420px] text-[15px] font-light leading-[1.7] text-muted">
-                Prefer to talk directly? Book a free 30-minute workflow review.
-                No pitch, no pressure — just an honest conversation about the
-                process, product, or website you want to improve and whether
-                we can help.
+                Prefer to talk directly? Book a free 30-minute call. No pitch,
+                no pressure — just an honest conversation about the work you
+                want to automate, the software you want built, or the engineers
+                you need, and whether we can help.
               </p>
               <ContactCalendly />
             </section>

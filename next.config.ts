@@ -1,4 +1,5 @@
 import type { NextConfig } from "next";
+import { RETIRED_USE_CASE_REDIRECTS } from "./lib/use-cases";
 
 const nextConfig: NextConfig = {
   images: {
@@ -18,6 +19,13 @@ const nextConfig: NextConfig = {
         destination: "/work/tappyio",
         permanent: true,
       },
+      // Use cases from the pre-AI positioning were retired in the pivot to AI
+      // & automation; send old links somewhere relevant.
+      ...Object.entries(RETIRED_USE_CASE_REDIRECTS).map(([slug, destination]) => ({
+        source: `/use-cases/${slug}`,
+        destination,
+        permanent: true,
+      })),
     ];
   },
 };

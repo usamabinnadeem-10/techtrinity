@@ -1,7 +1,7 @@
 /**
  * Data attributes that opt an element into `cta_click` tracking via the
  * global `CtaClickTracker`. Spread onto any link or button:
- *   <a href={BOOK_HREF} {...ctaAttrs("Book a Workflow Review", "hero")}>
+ *   <a href={BOOK_HREF} {...ctaAttrs("Book a Free Automation Call", "hero")}>
  */
 export type CtaTracking = {
   label: string;

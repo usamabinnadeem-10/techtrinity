@@ -11,13 +11,13 @@ export function ServicesProcess() {
           <h2 className="mt-4 font-display text-[clamp(34px,4vw,60px)] font-bold leading-[1.04] tracking-[-0.03em]">
             From first call
             <br />
-            to <em className="italic text-primary">software that fits.</em>
+            to <em className="italic text-primary">work that&apos;s live.</em>
           </h2>
           <p className="mt-6 text-[16px] font-light leading-[1.75] text-muted">
-            The first call is free. A paid workflow assessment is only
-            recommended when a process needs further investigation — if you
-            already have an adequate specification, we go from a scope review
-            straight to a proposal.
+            The first call is free. A paid automation assessment is only
+            recommended when it isn&apos;t yet clear what to automate or build —
+            if you already know, we go from a scope review straight to a
+            proposal. Staff augmentation has its own, simpler process.
           </p>
         </div>
         <ProcessSteps steps={ENGAGEMENT_STEPS} />

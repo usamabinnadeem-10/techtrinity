@@ -12,14 +12,14 @@ import type { PostListItem } from "@/lib/blog-types";
 import { breadcrumbSchema, JsonLd } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Inventory, Operations & Custom Software Notes",
+  title: "AI, Automation & Custom Software Notes",
   description:
-    "Practical writing for owners of inventory-heavy businesses — stock accuracy, reporting, warehouse workflows, and software decisions.",
+    "Practical writing on AI agents, automation, and custom software — what to automate, how to keep it reliable, and when not to use AI.",
   alternates: { canonical: "/blog" },
   openGraph: {
-    title: "Inventory, Operations & Custom Software Notes — TechTrinity",
+    title: "AI, Automation & Custom Software Notes — TechTrinity",
     description:
-      "Practical writing for owners of inventory-heavy businesses — stock accuracy, reporting, warehouse workflows, and software decisions.",
+      "Practical writing on AI agents, automation, and custom software — what to automate, how to keep it reliable, and when not to use AI.",
     url: "/blog",
     type: "website",
   },

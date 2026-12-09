@@ -14,12 +14,12 @@ import { breadcrumbSchema, JsonLd } from "@/lib/site";
 export const metadata: Metadata = {
   title: "About",
   description:
-    "Meet Usama Nadeem, Founder & CEO of TechTrinity, and the team building custom software for wholesale and distribution — shaped by building TappyIO for a live wholesale operation.",
+    "Meet Usama Nadeem, Founder & CEO of TechTrinity, and the team building AI agents, automation, and custom software — shaped by building and running TappyIO, a production ERP.",
   alternates: { canonical: "/about" },
   openGraph: {
     title: "About — TechTrinity",
     description:
-      "The founder and team behind TechTrinity's custom software for wholesale and distribution businesses.",
+      "The founder and team behind TechTrinity's AI automation, custom software, and staff augmentation.",
     url: "/about",
     type: "website",
   },

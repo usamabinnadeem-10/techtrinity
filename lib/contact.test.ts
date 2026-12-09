@@ -11,7 +11,7 @@ import {
   parseContactBody,
   readAttribution,
   serviceFromQuery,
-  showsOperationsFields,
+  showsWorkFields,
   validateContact,
   type ContactPayload,
 } from "./contact";
@@ -20,7 +20,7 @@ const valid: ContactPayload = {
   ...EMPTY_CONTACT,
   name: "Jane Doe",
   email: "jane@example.com",
-  message: "Our order handoffs are manual.",
+  message: "Our enquiry handling is manual.",
 };
 
 describe("service options", () => {
@@ -32,8 +32,11 @@ describe("service options", () => {
 describe("serviceFromQuery", () => {
   it("maps allowlisted slugs to form labels", () => {
     expect(serviceFromQuery("mvp")).toBe("MVP/product development");
-    expect(serviceFromQuery("workflow-assessment")).toBe("Operations workflow");
-    expect(serviceFromQuery("ai-automation")).toBe("AI automation");
+    expect(serviceFromQuery("workflow-assessment")).toBe("AI & automation");
+    expect(serviceFromQuery("ai-automation")).toBe("AI & automation");
+    expect(serviceFromQuery("development")).toBe("Custom software development");
+    expect(serviceFromQuery("operations")).toBe("Custom software development");
+    expect(serviceFromQuery("staff-augmentation")).toBe("Staff augmentation");
     expect(serviceFromQuery(" Website ")).toBe("Website");
   });
 
@@ -52,20 +55,22 @@ describe("serviceFromQuery", () => {
 });
 
 describe("progressive disclosure", () => {
-  it("shows operations questions only for operations / undecided enquiries", () => {
-    expect(showsOperationsFields("Operations workflow")).toBe(true);
-    expect(showsOperationsFields("Not sure yet")).toBe(true);
-    expect(showsOperationsFields("")).toBe(true);
-    expect(showsOperationsFields("MVP/product development")).toBe(false);
-    expect(showsOperationsFields("Website")).toBe(false);
+  it("shows work questions only for automation / development / undecided enquiries", () => {
+    expect(showsWorkFields("AI & automation")).toBe(true);
+    expect(showsWorkFields("Custom software development")).toBe(true);
+    expect(showsWorkFields("Not sure yet")).toBe(true);
+    expect(showsWorkFields("")).toBe(true);
+    expect(showsWorkFields("MVP/product development")).toBe(false);
+    expect(showsWorkFields("Website")).toBe(false);
+    expect(showsWorkFields("Staff augmentation")).toBe(false);
   });
 
-  it("drops hidden operations answers", () => {
+  it("drops hidden work answers", () => {
     const out = dropHiddenFields({
       ...valid,
       service: "MVP/product development",
-      focus: "Stock / inventory accuracy",
-      businessType: "Wholesale / distribution",
+      focus: "Lead / enquiry handling",
+      businessType: "Professional services",
       tools: "Excel",
     });
     expect(out.focus).toBe("");
@@ -121,10 +126,10 @@ describe("parseContactBody (server)", () => {
   };
 
   it("accepts a legacy payload without the new fields", () => {
-    const parsed = parseContactBody({ ...body, focus: "Order processing workflow" });
+    const parsed = parseContactBody({ ...body, focus: "Document processing / data entry" });
     expect(parsed).not.toBeNull();
     expect(parsed?.service).toBe("");
-    expect(parsed?.focus).toBe("Order processing workflow");
+    expect(parsed?.focus).toBe("Document processing / data entry");
   });
 
   it("rejects non-objects and missing required strings", () => {
@@ -148,11 +153,11 @@ describe("parseContactBody (server)", () => {
     }
   });
 
-  it("clears operations fields for services that hide them", () => {
+  it("clears work fields for services that hide them", () => {
     const parsed = parseContactBody({
       ...body,
       service: "Website",
-      focus: "Stock / inventory accuracy",
+      focus: "Lead / enquiry handling",
       businessType: "Other",
     });
     expect(parsed?.focus).toBe("");
@@ -210,11 +215,11 @@ describe("email rendering", () => {
     const html = buildContactEmailHtml({
       ...valid,
       name: "<b>Jane</b>",
-      service: "AI automation",
+      service: "AI & automation",
       utmSource: "linkedin",
       referrer: "www.linkedin.com",
     });
-    expect(html).toContain("AI automation");
+    expect(html).toContain("AI &amp; automation");
     expect(html).toContain("UTM source");
     expect(html).toContain("www.linkedin.com");
     expect(html).not.toContain("<b>Jane</b>");

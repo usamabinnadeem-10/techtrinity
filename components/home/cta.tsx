@@ -23,12 +23,12 @@ export function CTA({ section = "final-cta" }: Props) {
         <div data-reveal className="mx-auto max-w-[720px] text-center">
           <EditorialLabel>Let&apos;s Build</EditorialLabel>
           <h2 className="mt-3.5 mb-7 font-display text-[clamp(36px,5.5vw,80px)] font-black leading-[0.96] tracking-[-0.04em]">
-            Ready to fix the workflow that keeps{" "}
+            Ready to automate the work that keeps{" "}
             <em className="italic text-primary">slowing your team down?</em>
           </h2>
           <p className="mb-12 text-[17px] font-light leading-[1.75] text-muted">
             {PRIMARY_CTA_HELPER} Prefer to write? Send a message about the
-            workflow you want to improve.
+            work you want to automate or build.
           </p>
           <div className="flex flex-col items-stretch justify-center gap-3.5 sm:flex-row sm:flex-wrap sm:items-center">
             <LinkButton

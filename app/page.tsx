@@ -9,6 +9,7 @@ import { Hero } from "@/components/home/hero";
 import { SiteNav } from "@/components/home/nav";
 import { OneWorkflow } from "@/components/home/one-workflow";
 import { Problem } from "@/components/home/problem";
+import { ServicesOverview } from "@/components/home/services-overview";
 import { Process } from "@/components/home/process";
 import { RevealController } from "@/components/home/reveal-controller";
 import { SiteFooter } from "@/components/home/site-footer";
@@ -19,7 +20,7 @@ import {
   HOME_TITLE,
   homeFaqSchema,
   JsonLd,
-  operationsServiceSchema,
+  serviceLinesSchema,
   SITE_DESCRIPTION,
 } from "@/lib/site";
 
@@ -35,22 +36,23 @@ export const metadata: Metadata = {
   },
 };
 
-// Section order follows brief TT-05: attention → interest → desire → proof →
-// action. The framework guides the sequence; its labels are never displayed.
+// AI & automation leads: hero → the three service lines → the problem it
+// solves → what we automate → where to start → how it works → proof → action.
 export default function HomePage() {
   return (
     <>
-      <JsonLd data={[operationsServiceSchema(), homeFaqSchema()]} />
+      <JsonLd data={[...serviceLinesSchema(), homeFaqSchema()]} />
       <AmbientBackground />
       <SiteNav />
       <main>
         <Hero />
-        <TappyIOProof />
+        <ServicesOverview />
         <Problem />
-        <OneWorkflow />
         <AiAutomation />
-        <BuiltToLast />
+        <OneWorkflow />
         <Process />
+        <BuiltToLast />
+        <TappyIOProof />
         <Work />
         <Team />
         <Faq />

@@ -72,16 +72,15 @@ export function BlogList({ posts }: Props) {
       {posts.length === 0 ? (
         <div className="max-w-[640px] space-y-7">
           <p className="text-[17px] font-light leading-[1.8] text-muted">
-            We&apos;re preparing practical guides for owner-led wholesale,
-            distribution, and inventory-heavy businesses. Start with the
-            TappyIO case study to see the kind of operational problems we
-            build around.
+            We&apos;re preparing practical guides on AI agents, automation,
+            and custom software. In the meantime, see the kinds of work we
+            automate.
           </p>
           <Link
-            href="/work/tappyio"
+            href="/use-cases"
             className="inline-flex items-center gap-2 border-b border-border pb-1 text-sm font-medium text-foreground transition-colors hover:border-primary hover:text-primary"
           >
-            Read the TappyIO Case Study <span aria-hidden>→</span>
+            See AI &amp; Automation Use Cases <span aria-hidden>→</span>
           </Link>
         </div>
       ) : (
