@@ -50,12 +50,13 @@ export type Post = PostListItem & {
 };
 
 export const CATEGORY_SLUGS: Record<PostCategory, string> = {
-  "Inventory Accuracy": "inventory-accuracy",
-  "Warehouse Workflows": "warehouse-workflows",
-  "Manual Reporting": "manual-reporting",
+  "AI & Automation": "ai-automation",
+  "AI Agents": "ai-agents",
+  "Workflow Automation": "workflow-automation",
+  "Custom Software": "custom-software",
   "Custom vs Off-the-Shelf": "custom-vs-off-the-shelf",
-  "Multi-Location Operations": "multi-location-operations",
   "Software Audits": "software-audits",
+  "Staff Augmentation": "staff-augmentation",
 };
 
 export function categoryToSlug(category: PostCategory): string {

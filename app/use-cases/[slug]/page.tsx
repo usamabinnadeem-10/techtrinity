@@ -79,7 +79,7 @@ export default async function UseCaseDetailPage({
                 href={BOOK_HREF}
                 variant="accent"
                 size="lg"
-                cta={{ label: PRIMARY_CTA_LABEL, section: "use-case-hero", service: "operations" }}
+                cta={{ label: PRIMARY_CTA_LABEL, section: "use-case-hero", service: "ai-automation" }}
               >
                 {PRIMARY_CTA_LABEL}
               </LinkButton>
@@ -142,10 +142,10 @@ export default async function UseCaseDetailPage({
               {useCase.outcome}
             </p>
             <Link
-              href="/work/tappyio"
+              href="/services/ai-workflow-automation"
               className="mt-9 inline-flex items-center gap-2 border-b border-border pb-1 text-sm font-medium text-foreground transition-colors hover:border-primary hover:text-primary"
             >
-              See the TappyIO Case Study <span aria-hidden>→</span>
+              How we scope, test, and measure automation <span aria-hidden>→</span>
             </Link>
           </div>
         </section>
@@ -155,25 +155,25 @@ export default async function UseCaseDetailPage({
           <div className="mx-auto max-w-[760px] px-6 text-center md:px-12">
             <EditorialLabel>Next Step</EditorialLabel>
             <h2 className="mt-4 mb-8 font-display text-[clamp(34px,4.6vw,64px)] font-black leading-[0.98] tracking-[-0.035em]">
-              Ready to fix this{" "}
-              <em className="italic text-primary">in your operation?</em>
+              Ready to automate this{" "}
+              <em className="italic text-primary">in your business?</em>
             </h2>
             <div className="flex flex-wrap items-center justify-center gap-3.5">
               <LinkButton
                 href={BOOK_HREF}
                 variant="accent"
                 size="lg"
-                cta={{ label: PRIMARY_CTA_LABEL, section: "use-case-cta", service: "operations" }}
+                cta={{ label: PRIMARY_CTA_LABEL, section: "use-case-cta", service: "ai-automation" }}
               >
                 {PRIMARY_CTA_LABEL}
               </LinkButton>
               <LinkButton
-                href="/services/build-only"
+                href="/services/ai-workflow-automation"
                 variant="ghost"
                 size="lg"
-                cta={{ label: "Start with one workflow", section: "use-case-cta", service: "operations" }}
+                cta={{ label: "See AI & Automation", section: "use-case-cta", service: "ai-automation" }}
               >
-                Start with one workflow
+                See AI &amp; Automation
               </LinkButton>
             </div>
           </div>

@@ -2,12 +2,13 @@ import { DocumentTextIcon, ImageIcon } from "@sanity/icons";
 import { defineArrayMember, defineField, defineType } from "sanity";
 
 export const POST_CATEGORIES = [
-  "Inventory Accuracy",
-  "Warehouse Workflows",
-  "Manual Reporting",
+  "AI & Automation",
+  "AI Agents",
+  "Workflow Automation",
+  "Custom Software",
   "Custom vs Off-the-Shelf",
-  "Multi-Location Operations",
   "Software Audits",
+  "Staff Augmentation",
 ] as const;
 
 export const post = defineType({

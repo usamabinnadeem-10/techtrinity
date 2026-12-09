@@ -4,12 +4,12 @@ import { LinkButton } from "./button";
 import { EditorialLabel } from "./label";
 
 const DELIVERABLES = [
-  "Agreed workflow and boundaries",
-  "Necessary UI/UX",
-  "Scoped integrations",
-  "Acceptance checks with users",
-  "Deployment and handover",
-  "Launch-support terms",
+  "An agreed task and its boundaries",
+  "Clear human-approval points",
+  "Scoped integrations with your tools",
+  "Testing on your real examples",
+  "A reviewed pilot before full use",
+  "Monitoring, handover, and launch support",
 ];
 
 export function OneWorkflow() {
@@ -20,40 +20,41 @@ export function OneWorkflow() {
           <div data-reveal className="min-w-0">
             <EditorialLabel>Where to start</EditorialLabel>
             <h2 className="mt-4 font-display text-[clamp(32px,3.6vw,54px)] font-bold leading-[1.06] tracking-[-0.025em]">
-              Start with one workflow that{" "}
-              <em className="italic text-primary">needs to work better.</em>
+              Start with one task{" "}
+              <em className="italic text-primary">worth automating.</em>
             </h2>
             <p className="mt-6 text-[17px] font-light leading-[1.8] text-muted">
-              Choose a recurring problem—order handoffs, stock lookup, quote
-              preparation, reporting, or another defined process. We map the
-              steps, check the systems involved, and scope an improvement your
-              team can use in daily work.
+              Choose one piece of recurring work—enquiry handling, document
+              processing, support requests, data entry, or reporting. We map the
+              steps, check the systems involved, test on your real examples, and
+              put an automation into daily use. Then we expand when it&apos;s
+              proving its value.
             </p>
 
             <div className="mt-9 flex flex-col items-stretch gap-3.5 sm:flex-row sm:flex-wrap sm:items-center">
               <LinkButton
-                href="/services/build-only"
+                href="/services/ai-workflow-automation"
                 variant="accent"
                 className="justify-center"
                 cta={{
-                  label: "Defined Workflow Build",
+                  label: "AI & Automation",
                   section: "one-workflow",
-                  service: "operations",
+                  service: "ai-automation",
                 }}
               >
-                Defined Workflow Build
+                AI &amp; Automation
               </LinkButton>
               <LinkButton
                 href="/services/workflow-assessment"
                 variant="ghost"
                 className="justify-center"
                 cta={{
-                  label: "Workflow Assessment",
+                  label: "Automation Assessment",
                   section: "one-workflow",
                   service: "workflow-assessment",
                 }}
               >
-                Not sure yet? Workflow Assessment
+                Not sure where to start? Assessment
               </LinkButton>
             </div>
             <Link
@@ -61,7 +62,7 @@ export function OneWorkflow() {
               className="mt-6 inline-flex items-center gap-1.5 font-mono text-[12px] tracking-[0.04em] text-muted-foreground transition-colors hover:text-primary"
               {...ctaAttrs("All services", "one-workflow")}
             >
-              All services, including larger builds and ongoing support →
+              All services, including custom development and staff augmentation →
             </Link>
           </div>
 
@@ -90,10 +91,10 @@ export function OneWorkflow() {
                 Honest advice
               </p>
               <p className="mt-4 text-[15px] font-light leading-[1.75] text-muted">
-                If a standard inventory or ERP product fits your process, use it.
-                Custom software earns its place when the workflow is specific,
-                crosses several teams, or is already held together by manual
-                reconciliation—and we&apos;ll tell you which one you have.
+                Not every task needs AI. If a standard integration, a simple
+                rule, or a tool you already pay for does the job, use it. AI
+                earns its place when the work involves reading, judging, or
+                writing at volume—and we&apos;ll tell you which one you have.
               </p>
             </aside>
           </div>

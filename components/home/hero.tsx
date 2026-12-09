@@ -31,21 +31,22 @@ export function Hero() {
 
       <div className="relative z-10 flex w-full max-w-[920px] flex-col items-center">
         <div className="hero-rise-sm mb-8 [animation-delay:0.15s]">
-          <EditorialLabel>Custom software for wholesale &amp; distribution</EditorialLabel>
+          <EditorialLabel>AI &amp; automation for growing businesses</EditorialLabel>
         </div>
 
         <h1 className="hero-rise font-display text-[clamp(44px,8vw,116px)] font-black leading-[0.94] tracking-[-0.04em] [text-wrap:balance] [animation-delay:0.35s]">
-          Software that keeps your{" "}
-          <em className="font-bold italic text-primary">operation moving.</em>
+          Give your team its{" "}
+          <em className="font-bold italic text-primary">time back.</em>
         </h1>
 
         <p className="hero-rise-sm mt-8 max-w-[600px] text-[18px] font-light leading-[1.7] text-muted [text-wrap:pretty] [animation-delay:0.6s]">
-          We design and build tools for stock, orders, and reporting—and connect
-          the systems your team already uses. Start with one workflow that costs
-          time or creates mistakes, then expand as your business needs.
+          We design, build, and run AI agents and automations for the
+          repetitive work between your tools—enquiries, documents, data entry,
+          support, and reporting. When the job needs custom software or extra
+          engineers, we do that too.
         </p>
         <p className="hero-rise-sm mt-4 font-display text-[16px] italic tracking-[-0.01em] text-foreground/80 [animation-delay:0.7s]">
-          Designed for daily use. Built to maintain and improve.
+          Automation where it pays off. A person where it matters.
         </p>
 
         <div className="hero-rise-sm mt-10 flex w-full flex-col items-stretch justify-center gap-3.5 sm:w-auto sm:flex-row sm:flex-wrap sm:items-center [animation-delay:0.8s]">
@@ -59,13 +60,13 @@ export function Hero() {
             {PRIMARY_CTA_LABEL}
           </LinkButton>
           <LinkButton
-            href="/work/tappyio"
+            href="/services/ai-workflow-automation"
             variant="ghost"
             size="lg"
             className="justify-center"
-            cta={{ label: "See TappyIO", section: "hero" }}
+            cta={{ label: "See What We Automate", section: "hero", service: "ai-automation" }}
           >
-            See TappyIO
+            See What We Automate
           </LinkButton>
         </div>
         <p className="hero-fade mt-5 max-w-[440px] text-[13px] leading-[1.6] text-muted [animation-delay:1s]">

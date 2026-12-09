@@ -23,11 +23,11 @@ const FOOTER_LINKS: FooterLink[] = [
   },
 ];
 
-/** Secondary offers (TT-12/TT-15) — kept to a quiet second row. */
-const SECONDARY_SERVICE_LINKS: FooterLink[] = [
-  { href: "/services/ai-workflow-automation", label: "AI automation" },
-  { href: "/services/mvp-development", label: "MVP development" },
-  { href: "/services/business-websites", label: "Business websites" },
+/** The three service lines, in the order the business leads with them. */
+const SERVICE_LINE_LINKS: FooterLink[] = [
+  { href: "/services/ai-workflow-automation", label: "AI & automation" },
+  { href: "/services#development", label: "Development" },
+  { href: "/services/staff-augmentation", label: "Staff augmentation" },
 ];
 
 export function SiteFooter() {
@@ -40,8 +40,8 @@ export function SiteFooter() {
               TechTrinity
             </span>
             <span className="max-w-[320px] text-[12px] font-light leading-[1.6] text-muted-foreground">
-              Custom software for wholesale &amp; distribution — tools for stock,
-              orders, and reporting, built for daily use.
+              AI &amp; automation for growing businesses — plus custom
+              software development and staff augmentation.
             </span>
             <address className="max-w-[320px] text-[12px] font-light not-italic leading-[1.6] text-muted-foreground">
               {ORG_ADDRESS_LINE}
@@ -69,13 +69,13 @@ export function SiteFooter() {
           </span>
         </div>
         <nav
-          aria-label="Secondary services"
+          aria-label="Services"
           className="mt-6 flex flex-wrap items-baseline gap-x-5 gap-y-2 border-t border-border pt-5"
         >
           <span className="font-mono text-[10px] uppercase tracking-[0.16em] text-muted-foreground">
-            Also
+            Services
           </span>
-          {SECONDARY_SERVICE_LINKS.map((link) => (
+          {SERVICE_LINE_LINKS.map((link) => (
             <Link
               key={link.href}
               href={link.href}

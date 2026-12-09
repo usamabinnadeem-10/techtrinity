@@ -2,23 +2,23 @@ import { EditorialLabel } from "./label";
 
 type Commitment = { title: string; body: string };
 
-// Copy per brief TT-08 — each maps to a delivery practice; do not broaden.
+// Each commitment maps to a delivery practice; do not broaden.
 const COMMITMENTS: Commitment[] = [
   {
     title: "Ownership",
-    body: "Agreed code, documentation, and account access are handed over so your business retains control.",
+    body: "Agreed code, workflows, documentation, and account access are handed over so your business retains control.",
   },
   {
     title: "Maintainability",
     body: "We use established technology and document the decisions another engineer will need to understand.",
   },
   {
-    title: "Usability",
-    body: "Key workflows are designed and reviewed with the people who will use the system.",
+    title: "Control",
+    body: "Automations get only the access they need, log what they do, and hand uncertain cases to a person.",
   },
   {
     title: "Continuity",
-    body: "Launch support is included as scoped. Ongoing maintenance and improvements are available separately.",
+    body: "Launch support is included as scoped. Ongoing monitoring, maintenance, and improvements are available separately.",
   },
 ];
 
@@ -29,7 +29,7 @@ export function BuiltToLast() {
         <div className="mb-14 max-w-[760px]" data-reveal>
           <EditorialLabel>Built to last</EditorialLabel>
           <h2 className="mt-4 font-display text-[clamp(30px,3.4vw,52px)] font-bold leading-[1.06] tracking-[-0.025em]">
-            Built for daily use—{" "}
+            Built for real work—{" "}
             <em className="italic text-primary">and the changes that come next.</em>
           </h2>
         </div>

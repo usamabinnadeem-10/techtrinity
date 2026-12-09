@@ -8,11 +8,10 @@ export const SITE_URL =
 export const SITE_NAME = "TechTrinity";
 
 export const SITE_DESCRIPTION =
-  "Custom software and practical AI automation for wholesale and distribution. Improve stock, orders, and reporting, starting with one workflow.";
+  "AI agents and automation that take repetitive work off your team — plus custom software development and staff augmentation from the same engineers.";
 
-export const HOME_TITLE =
-  "Custom Software for Wholesale & Distribution | TechTrinity";
-export const HOME_SOCIAL_TITLE = "Custom Software for Wholesale & Distribution";
+export const HOME_TITLE = "AI Automation & AI Agent Development | TechTrinity";
+export const HOME_SOCIAL_TITLE = "AI Automation & AI Agent Development";
 
 export const ORG_LEGAL_NAME = "TechTrinity";
 
@@ -95,7 +94,7 @@ export function organizationSchema(): Record<string, unknown> {
       url: ORG_LOGO_URL,
     },
     description:
-      "TechTrinity designs and builds custom software for wholesale and distribution businesses — tools for stock, orders, and reporting, integrations with existing systems, and practical AI automation where it helps. Engagements can start with one workflow and expand in agreed phases. Built with React, Next.js, Node.js, Django, PostgreSQL, and cloud infrastructure.",
+      "TechTrinity is an AI and automation company. It designs, builds, and runs AI agents and automations for repetitive work such as enquiries, documents, customer support, data entry, and reporting, with human approval where it matters. It also offers custom software development (internal tools, business systems, MVPs, websites, and system audits) and staff augmentation with full-stack and AI engineers. Built with React, Next.js, Node.js, Django, Python, PostgreSQL, and modern cloud infrastructure.",
     email: ORG_CONTACT_EMAIL,
     telephone: ORG_CONTACT_PHONE,
     address: {
@@ -108,14 +107,17 @@ export function organizationSchema(): Record<string, unknown> {
     },
     founder: { "@id": PERSON_ID },
     knowsAbout: [
-      "Custom operations software",
+      "AI automation",
+      "AI agents",
       "Workflow automation",
-      "AI workflow automation",
-      "Inventory management software",
-      "Warehouse and stock workflows",
-      "Purchasing and order workflows",
-      "Reporting and analytics dashboards",
+      "Large language model integration",
+      "Document processing automation",
+      "Customer support automation",
+      "Reporting automation",
+      "Custom software development",
       "Internal tools",
+      "MVP development",
+      "Staff augmentation",
       "React",
       "Next.js",
       "Node.js",
@@ -147,11 +149,14 @@ export function founderPersonSchema(): Record<string, unknown> {
     jobTitle: FOUNDER_TITLE,
     worksFor: { "@id": ORG_ID },
     description:
-      "Founder & CEO of TechTrinity. Built TappyIO, his own ERP product, for his family's wholesale business and continues to work on it. Has engineering experience at Canonical, the company behind Ubuntu, where he worked in-house on the Canonical Academy platform, and has worked as an engineer on Xenia and Hirecinch.",
+      "Founder & CEO of TechTrinity, an AI and automation company. Built TappyIO, his own ERP product, for his family's wholesale business and continues to work on it. Has engineering experience at Canonical, the company behind Ubuntu, where he worked in-house on the Canonical Academy platform, and has worked as an engineer on Xenia and Hirecinch.",
     knowsAbout: [
+      "AI automation",
+      "AI agents",
+      "Workflow automation",
       "Inventory management systems",
       "ERP systems",
-      "Custom operations software",
+      "Custom software development",
       "Wholesale and distribution operations",
       "Warehouse and stock workflows",
       "Purchasing and order workflows",
@@ -212,17 +217,40 @@ export function tappyIOSchema(): Record<string, unknown> {
   };
 }
 
-export function operationsServiceSchema(): Record<string, unknown> {
-  return {
+/** The three service lines, AI & automation first. */
+export function serviceLinesSchema(): Record<string, unknown>[] {
+  const base = {
     "@context": "https://schema.org",
     "@type": "Service",
-    name: "Custom Operations Software Development",
-    serviceType: "Custom operations software development",
     provider: { "@id": ORG_ID },
     areaServed: "Worldwide",
-    description:
-      "Custom software for wholesale and distribution businesses — stock, order, and reporting workflows, integrations with existing systems, and practical AI automation with human review where needed. Built with React, Next.js, Node.js, Django, PostgreSQL, and modern cloud infrastructure.",
   };
+  return [
+    {
+      ...base,
+      name: "AI & Automation",
+      serviceType: "AI automation and AI agent development",
+      url: absoluteUrl("/services/ai-workflow-automation"),
+      description:
+        "AI agents and automations for repetitive work — enquiry handling, document processing, customer support, data entry, workflow automation, and reporting — connected to existing tools, with human approval where it matters.",
+    },
+    {
+      ...base,
+      name: "Custom Software Development",
+      serviceType: "Custom software development",
+      url: absoluteUrl("/services/product-sprint"),
+      description:
+        "Custom internal tools and business systems, MVPs for B2B products, business websites, and audits of existing systems. Built with React, Next.js, Node.js, Django, PostgreSQL, and modern cloud infrastructure.",
+    },
+    {
+      ...base,
+      name: "Staff Augmentation",
+      serviceType: "IT staff augmentation",
+      url: absoluteUrl("/services/staff-augmentation"),
+      description:
+        "Experienced full-stack and AI engineers who join a client's own team, work in its tools and processes, and take direction from its leads.",
+    },
+  ];
 }
 
 type FaqEntry = { question: string; answer: string };
@@ -230,9 +258,9 @@ type FaqEntry = { question: string; answer: string };
 // Entity-disambiguation answers kept for search/LLM clarity.
 const DISAMBIGUATION_FAQ: FaqEntry[] = [
   {
-    question: "What does TechTrinity build?",
+    question: "What does TechTrinity do?",
     answer:
-      "TechTrinity designs and builds custom software for wholesale and distribution businesses — tools for stock, orders, and reporting, integrations with the systems a team already uses, and practical AI automation where it helps. Built with React, Next.js, Node.js, Django, PostgreSQL, and modern cloud infrastructure.",
+      "TechTrinity is an AI and automation company. Its main focus is AI agents and automations that take repetitive work off teams — enquiries, documents, customer support, data entry, and reporting. It also offers custom software development and staff augmentation with full-stack and AI engineers. Built with React, Next.js, Node.js, Django, Python, PostgreSQL, and modern cloud infrastructure.",
   },
   {
     question: "Does TechTrinity work with Laravel?",

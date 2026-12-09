@@ -12,24 +12,24 @@ test("renders a Cookie settings control", () => {
   expect(screen.getByRole("button", { name: /cookie settings/i })).toBeInTheDocument();
 });
 
-test("links to the secondary services", () => {
+test("links to the three service lines", () => {
   render(<SiteFooter />);
-  expect(screen.getByRole("link", { name: "AI automation" })).toHaveAttribute(
+  expect(screen.getByRole("link", { name: "AI & automation" })).toHaveAttribute(
     "href",
     "/services/ai-workflow-automation",
   );
-  expect(screen.getByRole("link", { name: "MVP development" })).toHaveAttribute(
+  expect(screen.getByRole("link", { name: "Development" })).toHaveAttribute(
     "href",
-    "/services/mvp-development",
+    "/services#development",
   );
   expect(
-    screen.getByRole("link", { name: "Business websites" }),
-  ).toHaveAttribute("href", "/services/business-websites");
+    screen.getByRole("link", { name: "Staff augmentation" }),
+  ).toHaveAttribute("href", "/services/staff-augmentation");
 });
 
-test("uses the wholesale & distribution positioning", () => {
+test("leads with the AI & automation positioning", () => {
   render(<SiteFooter />);
   expect(
-    screen.getByText(/custom software for wholesale & distribution/i),
+    screen.getByText(/AI & automation for growing businesses/i),
   ).toBeInTheDocument();
 });

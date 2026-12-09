@@ -21,7 +21,7 @@ const valid = {
   name: "Jane",
   email: "jane@example.com",
   message: "We need a better quoting workflow.",
-  service: "AI automation",
+  service: "AI & automation",
   utmSource: "linkedin",
 };
 
@@ -43,7 +43,7 @@ describe("POST /api/contact", () => {
     expect(await res.json()).toEqual({ success: true });
     expect(send).toHaveBeenCalledOnce();
     const args = send.mock.calls[0][0];
-    expect(args.subject).toContain("AI automation");
+    expect(args.subject).toContain("AI & automation");
     expect(args.html).toContain("linkedin");
   });
 

@@ -39,15 +39,15 @@ export function TappyIOProof() {
           <div className="min-w-0">
             <EditorialLabel>{OWN_PRODUCT_LABEL} · TappyIO</EditorialLabel>
             <h2 className="mt-5 font-display text-[clamp(28px,3vw,46px)] font-bold leading-[1.06] tracking-[-0.025em]">
-              Built for a real wholesale operation—{" "}
-              <em className="italic text-primary">maintained for daily use.</em>
+              Engineering proven in daily use—{" "}
+              <em className="italic text-primary">not just in demos.</em>
             </h2>
             <p className="mt-4 text-[16px] font-light leading-[1.75] text-muted">
               Usama built TappyIO for his family&apos;s wholesale textile
-              business to replace spreadsheets and fragile backups with stock,
-              order, and reporting numbers the whole team can check. It is the
-              clearest example of how we work: close to the people using it, and
-              improved as the business changes.
+              business to replace spreadsheets and fragile backups with numbers
+              the whole team can check. It is the clearest example of how we
+              build, whether it&apos;s an automation or a full system: close to
+              the people using it, and improved as the business changes.
             </p>
 
             {FACTS.length > 0 && (

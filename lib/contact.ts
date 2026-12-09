@@ -3,15 +3,16 @@ import { SERVICE_INTENTS } from "@/lib/offer";
 // ── Option lists ────────────────────────────────────────────────────────────
 
 /**
- * Service choices shown in the contact form (brief TT-10). Order is the display
+ * Service choices shown in the contact form. Order is the display
  * order. Every value must also be a value of `SERVICE_INTENTS` in lib/offer.ts
  * so `?service=` preselection and the form cannot drift apart (see test).
  */
 export const SERVICE_OPTIONS = [
-  "Operations workflow",
-  "AI automation",
+  "AI & automation",
+  "Custom software development",
   "MVP/product development",
   "Website",
+  "Staff augmentation",
   "Existing system review",
   "Ongoing support",
   "Not sure yet",
@@ -20,13 +21,13 @@ export const SERVICE_OPTIONS = [
 export type ServiceOption = (typeof SERVICE_OPTIONS)[number];
 
 export const WORKFLOW_FOCUS_OPTIONS = [
-  "Stock / inventory accuracy",
-  "Order processing workflow",
-  "Purchasing / replenishment",
-  "Warehouse or branch coordination",
-  "Manual reporting / dashboards",
-  "Existing system audit",
-  "Ongoing improvements to a live system",
+  "Lead / enquiry handling",
+  "Customer support",
+  "Document processing / data entry",
+  "Reporting / dashboards",
+  "Connecting tools / integrations",
+  "Internal assistant / knowledge search",
+  "Custom software or internal tool",
   "Not sure yet",
 ] as const;
 
@@ -37,7 +38,8 @@ export const ROLE_OPTIONS = [
   "Managing Director / President",
   "General Manager",
   "Operations Manager",
-  "Warehouse / Inventory Manager",
+  "Product / Engineering Lead",
+  "Sales / Marketing Lead",
   "Finance / Admin",
   "Other",
 ] as const;
@@ -45,11 +47,13 @@ export const ROLE_OPTIONS = [
 export type Role = (typeof ROLE_OPTIONS)[number];
 
 export const BUSINESS_TYPE_OPTIONS = [
+  "Professional services",
+  "E-commerce / retail",
+  "SaaS / technology",
   "Wholesale / distribution",
-  "Import / export",
-  "Light manufacturing",
-  "Inventory-heavy retail",
-  "Multi-location operations",
+  "Manufacturing / logistics",
+  "Healthcare",
+  "Real estate",
   "Other",
 ] as const;
 
@@ -144,23 +148,28 @@ export function isServiceOption(value: unknown): value is ServiceOption {
 }
 
 /**
- * Operations-specific questions (workflow focus, business type) are shown only
- * when the enquiry could be about an operations workflow. A product founder or
- * website buyer never sees inventory questions.
+ * Questions about the work to automate or build (focus, industry) are shown
+ * only for automation, custom-development, or undecided enquiries. A product
+ * founder, website buyer, or staffing enquiry never sees them.
  */
-export function showsOperationsFields(service: ServiceOption | ""): boolean {
-  return service === "" || service === "Operations workflow" || service === "Not sure yet";
+export function showsWorkFields(service: ServiceOption | ""): boolean {
+  return (
+    service === "" ||
+    service === "AI & automation" ||
+    service === "Custom software development" ||
+    service === "Not sure yet"
+  );
 }
 
-/** "Current tools" is relevant to operations and automation enquiries. */
+/** "Current tools" is relevant to automation, development, and staffing enquiries. */
 export function showsToolsField(service: ServiceOption | ""): boolean {
-  return showsOperationsFields(service) || service === "AI automation";
+  return showsWorkFields(service) || service === "Staff augmentation";
 }
 
 /** Clears answers to questions that are hidden for the chosen service. */
 export function dropHiddenFields(payload: ContactPayload): ContactPayload {
   const next = { ...payload };
-  if (!showsOperationsFields(payload.service)) {
+  if (!showsWorkFields(payload.service)) {
     next.focus = "";
     next.businessType = "";
   }
@@ -351,8 +360,8 @@ export function buildContactEmailHtml(payload: ContactPayload): string {
         ${row("Service", payload.service || "Not specified")}
         ${row("Company", payload.company.trim())}
         ${row("Role", payload.role)}
-        ${row("Business type", payload.businessType)}
-        ${row("Workflow focus", payload.focus)}
+        ${row("Industry", payload.businessType)}
+        ${row("Focus", payload.focus)}
         ${row("Current tools", payload.tools.trim())}
         ${row("Urgency", payload.urgency)}
         ${row("UTM source", payload.utmSource)}

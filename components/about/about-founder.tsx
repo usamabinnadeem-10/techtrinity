@@ -110,9 +110,9 @@ export function AboutFounder() {
               <p>
                 TappyIO started as a replacement for spreadsheets and
                 fragile backups. Working on it day to day teaches the lessons
-                that matter in operational software: every shortcut in stock,
-                permissions, or reporting eventually shows up as a mistake
-                someone has to fix.
+                that matter in any system a business depends on, automated or
+                not: every shortcut in data, permissions, or reporting
+                eventually shows up as a mistake someone has to fix.
               </p>
               <p>
                 My engineering experience also includes two years at{" "}
@@ -128,14 +128,16 @@ export function AboutFounder() {
               </p>
               <p>
                 I started TechTrinity because the same story kept repeating — a
-                business owner with a real operational problem, a real budget,
-                and real urgency, handed software built to win a proposal, not
-                to survive a Monday-morning stock count.
+                business with a real problem, a real budget, and real urgency,
+                handed technology built to win a proposal or a demo, not to
+                survive a busy Monday morning. AI has made that gap wider, not
+                narrower.
               </p>
               <p>
                 What&apos;s different here happens before any code gets written.
-                We sit with your operation first — how stock moves, where the
-                numbers break, what your team will actually open every day.
+                We sit with your team first — how the work really flows, where
+                time and accuracy are lost, and what people will actually use
+                every day.
                 That&apos;s the only way to build something that gets used
                 instead of abandoned.
               </p>

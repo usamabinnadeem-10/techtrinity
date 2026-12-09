@@ -22,8 +22,8 @@ export function ServicesCTA() {
             <em className="italic text-primary">service fits?</em>
           </h2>
           <p className="mb-12 text-[17px] font-light leading-[1.75] text-muted">
-            Book a free 30-minute call. Tell us what&apos;s slowing your
-            operation down, and we&apos;ll point you to the right service — or
+            Book a free 30-minute call. Tell us what&apos;s taking up your
+            team&apos;s time, and we&apos;ll point you to the right service — or
             tell you honestly if we&apos;re not the right team.
           </p>
           <div className="flex flex-wrap items-center justify-center gap-3.5">

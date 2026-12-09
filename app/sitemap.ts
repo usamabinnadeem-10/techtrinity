@@ -16,19 +16,19 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const staticRoutes: MetadataRoute.Sitemap = [
     {
       url: `${SITE_URL}/`,
-      lastModified: new Date("2026-06-23"),
+      lastModified: new Date("2026-12-09"),
       changeFrequency: "weekly",
       priority: 1,
     },
     {
       url: `${SITE_URL}/services`,
-      lastModified: new Date("2026-09-24"),
+      lastModified: new Date("2026-12-09"),
       changeFrequency: "monthly",
       priority: 0.9,
     },
     {
       url: `${SITE_URL}/about`,
-      lastModified: new Date("2026-05-10"),
+      lastModified: new Date("2026-12-09"),
       changeFrequency: "monthly",
       priority: 0.8,
     },
@@ -40,7 +40,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     },
     {
       url: `${SITE_URL}/use-cases`,
-      lastModified: new Date("2026-06-22"),
+      lastModified: new Date("2026-12-09"),
       changeFrequency: "monthly",
       priority: 0.8,
     },
@@ -55,7 +55,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const serviceRoutes: MetadataRoute.Sitemap = getAllServiceSlugs().map(
     (slug) => ({
       url: `${SITE_URL}/services/${slug}`,
-      lastModified: new Date("2026-09-24"),
+      lastModified: new Date("2026-12-09"),
       changeFrequency: "monthly",
       priority: 0.8,
     }),
@@ -64,7 +64,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const useCaseRoutes: MetadataRoute.Sitemap = getAllUseCaseSlugs().map(
     (slug) => ({
       url: `${SITE_URL}/use-cases/${slug}`,
-      lastModified: new Date("2026-06-22"),
+      lastModified: new Date("2026-12-09"),
       changeFrequency: "monthly",
       priority: 0.7,
     }),

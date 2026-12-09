@@ -58,13 +58,13 @@ describe("CaseOutcomes", () => {
 describe("CaseCTA", () => {
   it("links to booking, the related workflow, and the work anchor with tracking", () => {
     render(<CaseCTA caseStudy={base} />);
-    const book = screen.getByRole("link", { name: /book a workflow review/i });
+    const book = screen.getByRole("link", { name: /book a free automation call/i });
     expect(book).toHaveAttribute("href", BOOK_HREF);
     expect(book).toHaveAttribute("data-cta-section", "case-study-tappyio");
 
-    const related = screen.getByRole("link", { name: /discuss an operations workflow/i });
-    expect(related).toHaveAttribute("href", "/contact?service=operations#message");
-    expect(related).toHaveAttribute("data-cta-service", "operations");
+    const related = screen.getByRole("link", { name: /discuss a custom build/i });
+    expect(related).toHaveAttribute("href", "/contact?service=development#message");
+    expect(related).toHaveAttribute("data-cta-service", "development");
 
     expect(screen.getByRole("link", { name: /see other work/i })).toHaveAttribute(
       "href",

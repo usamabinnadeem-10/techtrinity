@@ -15,7 +15,7 @@ import {
   dropHiddenFields,
   readAttribution,
   serviceFromQuery,
-  showsOperationsFields,
+  showsWorkFields,
   showsToolsField,
   validateContact,
   type ContactErrors,
@@ -184,7 +184,7 @@ export function ContactForm() {
   };
 
   const errorCount = Object.keys(errors).length;
-  const showOps = showsOperationsFields(values.service);
+  const showOps = showsWorkFields(values.service);
   const showTools = showsToolsField(values.service);
 
   if (status === "success") {
@@ -311,7 +311,7 @@ export function ContactForm() {
           <SelectField
             id="contact-focus"
             name="focus"
-            label="What best describes the workflow you want to fix?"
+            label="What would you like to automate or build?"
             options={WORKFLOW_FOCUS_OPTIONS}
             value={values.focus}
             onChange={(v) => update("focus", v as ContactPayload["focus"])}
@@ -319,7 +319,7 @@ export function ContactForm() {
           <SelectField
             id="contact-business-type"
             name="businessType"
-            label="Business type"
+            label="Industry"
             options={BUSINESS_TYPE_OPTIONS}
             value={values.businessType}
             onChange={(v) =>
@@ -335,7 +335,7 @@ export function ContactForm() {
         label="Company name"
         optional
         autoComplete="organization"
-        placeholder="Acme Distribution Co."
+        placeholder="Acme Inc."
         maxLength={MAX_LENGTHS.company}
         value={values.company}
         error={errors.company}

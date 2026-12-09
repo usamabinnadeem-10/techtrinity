@@ -1,49 +1,59 @@
 # TechTrinity
 
-> TechTrinity designs and builds custom software for wholesale and distribution businesses — tools for stock, orders, and reporting, connected to the systems a team already uses, with practical AI automation where it helps. Engagements can start with one workflow and expand as the business needs.
+> TechTrinity is an AI and automation company. It designs, builds, and runs AI agents and automations that take repetitive work off teams — enquiries, documents, customer support, data entry, and reporting — with human approval where it matters. Behind that sits a development practice (custom software, MVPs, websites, and system audits) and staff augmentation with full-stack and AI engineers.
 
-TechTrinity is for owners and operations leaders at wholesale and distribution businesses with manual work between orders, inventory, reporting, and existing software. It also builds focused first versions of B2B products (MVPs) and business websites connected to an enquiry process.
+TechTrinity works with growing businesses whose teams lose time to repetitive, high-volume work between their tools. It starts with one task worth automating, tests on real examples, and expands once the automation is proving its value. It recommends a standard integration, a simple rule-based automation, or an existing product when one does the job better than AI.
 
-TechTrinity is not a SaaS subscription product or a template-based ERP vendor. It recommends an existing product when one fits the workflow. Where custom software is justified, it maps the workflow, agrees the scope, and builds software that is designed for daily use and can be maintained and improved.
-
-Primary technology stack: React, Next.js, Node.js, Django, and PostgreSQL on modern cloud infrastructure. TechTrinity does not offer Laravel or PHP development.
+Primary technology: AI agents and large language model integrations, workflow automation, React, Next.js, Node.js, Django, Python, and PostgreSQL on modern cloud infrastructure. TechTrinity does not offer Laravel or PHP development.
 
 Founder: Usama Nadeem (Usama Bin Nadeem), Founder & CEO, based in Lahore, Pakistan. He built TappyIO, his own ERP product, for his family's wholesale business, and has engineering experience at Canonical, the company behind Ubuntu.
 
-Core positioning:
+Service lines, in order of focus:
 
-* Custom software for wholesale and distribution operations: stock, orders, reporting, and integrations
-* Start with one valuable workflow; expand in agreed phases when justified
-* Practical AI automation with explicit boundaries and human review where needed
+1. AI & Automation (main focus): AI agents, workflow automation, document processing, support automation, reporting automation, internal assistants
+2. Development: custom software and internal tools, MVPs for B2B products, business websites, existing system audits
+3. Staff Augmentation: full-stack and AI engineers who join a client's own team
+
+How engagements work:
+
+* Free introductory call; a paid automation assessment only when further discovery is needed
 * Clear scope, agreed milestones, and changes approved before additional work begins
-* Direct access to the people responsible for the project
-* Free introductory call; a paid workflow assessment only when further discovery is needed
-* Two weeks of launch support included; ongoing maintenance available separately under an agreement
+* Automations tested on real examples and piloted with staff review before full use
+* Explicit human-approval points, least-privilege access, logged actions, and hand-off to a person when information is uncertain
+* Two weeks of launch support included; ongoing monitoring and improvements available separately under an agreement
 
 ## Core Pages
 
-* [Home](https://www.techtrinity.ai/): Positioning, recognisable operational problems, the one-workflow starting point, practical AI automation, how engagements work, selected engineering work, team, and FAQ.
-* [Services](https://www.techtrinity.ai/services): Ways to work with TechTrinity, from a workflow assessment to larger phased builds and ongoing support.
-* [Use Cases](https://www.techtrinity.ai/use-cases): Operational problems TechTrinity builds around, including inventory accuracy, manual reporting, and order workflows.
+* [Home](https://www.techtrinity.ai/): AI & automation positioning, the three service lines, what we automate, where to start, how engagements work, engineering proof, team, and FAQ.
+* [Services](https://www.techtrinity.ai/services): The three service lines — AI & automation, development, and staff augmentation.
+* [Use Cases](https://www.techtrinity.ai/use-cases): Where AI and automation pay off first: enquiries, documents, customer support, and reporting.
 * [About](https://www.techtrinity.ai/about): Founder story, team, working principles, and engineering background.
-* [Contact](https://www.techtrinity.ai/contact): Book a free 30-minute workflow review or send a message.
+* [Contact](https://www.techtrinity.ai/contact): Book a free 30-minute automation call or send a message.
 
-## Services
+## AI & Automation
 
-* [Workflow Assessment](https://www.techtrinity.ai/services/workflow-assessment): Paid, separately scoped discovery for a costly workflow — process map, dependencies, build/configure/buy recommendation, and implementation options.
-* [Defined Workflow Build](https://www.techtrinity.ai/services/build-only): Focused build for one defined operational workflow once the scope is sufficiently understood.
-* [Larger Operations Build](https://www.techtrinity.ai/services/product-sprint): Larger operations systems delivered in agreed phases.
-* [Ongoing Support & Improvements](https://www.techtrinity.ai/services/growth-retainer): Ongoing maintenance and improvement of live systems under an agreement.
-* [Existing System Audit](https://www.techtrinity.ai/services/technical-audit): Technical review of an existing codebase — what to fix, replace, or leave alone.
-* [AI Workflow Automation](https://www.techtrinity.ai/services/ai-workflow-automation): Bounded AI automation for enquiries, documents, and routine information requests, with defined human approval.
+* [AI & Automation](https://www.techtrinity.ai/services/ai-workflow-automation): AI agents and automations for enquiries, documents, support, data entry, workflow automation, and reporting, with defined human approval.
+* [Automation Assessment](https://www.techtrinity.ai/services/workflow-assessment): Paid, separately scoped discovery that maps where AI and automation will pay off, with a prioritised plan.
+* [Ongoing Support & Improvements](https://www.techtrinity.ai/services/growth-retainer): Monitoring, maintenance, and improvement of live automations and systems under an agreement.
+
+## Development
+
+* [Custom Software Development](https://www.techtrinity.ai/services/product-sprint): Internal tools and business systems delivered in agreed phases.
+* [Defined Workflow Build](https://www.techtrinity.ai/services/build-only): Focused build for one clearly specified tool or workflow.
 * [MVP Development](https://www.techtrinity.ai/services/mvp-development): Focused first versions of B2B products.
 * [Business Websites](https://www.techtrinity.ai/services/business-websites): Business websites connected to an enquiry process.
+* [Existing System Audit](https://www.techtrinity.ai/services/technical-audit): Technical review of an existing codebase — what to fix, replace, or leave alone.
+
+## Staff Augmentation
+
+* [Staff Augmentation](https://www.techtrinity.ai/services/staff-augmentation): Full-stack and AI engineers who join a client's team, work in its tools and processes, and take direction from its leads.
 
 ## Use Cases
 
-* [Inventory Accuracy](https://www.techtrinity.ai/use-cases/inventory-accuracy): Stock movements, transfers, adjustments, product availability, audit trails, and location-level stock visibility.
-* [Manual Reporting](https://www.techtrinity.ai/use-cases/manual-reporting): Dashboards and reports for stock, sales, purchases, margins, receivables, and branch performance.
-* [Order Workflows](https://www.techtrinity.ai/use-cases/order-workflows): Order status pipelines for sales, warehouse, picking, dispatch, backorders, and internal handoffs.
+* [Lead & Enquiry Handling](https://www.techtrinity.ai/use-cases/lead-and-enquiry-handling): AI agents that read, qualify, and route enquiries and update the CRM.
+* [Document Processing](https://www.techtrinity.ai/use-cases/document-processing): Extraction of data from invoices, orders, forms, and contracts into business systems, with review of uncertain fields.
+* [Customer Support](https://www.techtrinity.ai/use-cases/customer-support-automation): Support assistants that answer routine questions from a company's own knowledge and escalate the rest.
+* [Reporting Automation](https://www.techtrinity.ai/use-cases/reporting-automation): Automated, reconciled reports and plain-language summaries from several systems.
 
 ## Case Studies
 
@@ -54,21 +64,20 @@ Core positioning:
 
 ## Topics TechTrinity Can Help With
 
-* Wholesale and distribution operations software
-* Inventory and stock visibility
-* Order entry and order-status workflows
-* Reporting automation and owner dashboards
-* Integrations between existing business systems
-* Practical AI automation: enquiry qualification, quote preparation, order-status assistance
-* Purchasing and replenishment workflows
-* Branch transfer workflows
-* Audit trails and accountability
-* Custom ERP systems and spreadsheet replacement
-* Existing system audits
+* AI automation and AI agent development
+* Lead qualification and enquiry routing
+* Document processing and data-entry automation
+* Customer support automation
+* Workflow automation and integrations between business tools
+* Reporting automation and AI-written summaries
+* Internal assistants over company documents and data
+* Custom software, internal tools, and spreadsheet replacement
 * MVPs for B2B products
 * Business websites connected to enquiry handling
+* Existing system audits
+* Staff augmentation with full-stack and AI engineers
 
 ## Optional
 
-* [Blog](https://www.techtrinity.ai/blog): Practical writing for owners and operators of inventory-heavy businesses about stock accuracy, reporting, warehouse workflows, and software decisions.
+* [Blog](https://www.techtrinity.ai/blog): Practical writing on AI agents, automation, and custom software.
 * [LinkedIn](https://www.linkedin.com/company/techtrinity-ai/): TechTrinity's LinkedIn presence.

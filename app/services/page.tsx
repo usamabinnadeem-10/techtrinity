@@ -8,11 +8,10 @@ import { ServicesFit } from "@/components/services/services-fit";
 import { ServicesGrid } from "@/components/services/services-grid";
 import { ServicesHeader } from "@/components/services/services-header";
 import { ServicesProcess } from "@/components/services/services-process";
-import { ServicesSecondary } from "@/components/services/services-secondary";
 import { breadcrumbSchema, JsonLd } from "@/lib/site";
 
 const DESCRIPTION =
-  "Workflow assessments, defined builds, phased larger builds, and ongoing support for wholesale and distribution — plus AI automation, MVPs, and websites.";
+  "AI agents and automation as our main focus, plus custom software development, MVPs, websites, and staff augmentation with full-stack and AI engineers.";
 
 export const metadata: Metadata = {
   title: "Services",
@@ -40,7 +39,6 @@ export default function ServicesPage() {
       <main>
         <ServicesHeader />
         <ServicesGrid />
-        <ServicesSecondary />
         <ServicesProcess />
         <ServicesFit />
         <ServicesCTA />

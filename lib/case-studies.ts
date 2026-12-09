@@ -1332,9 +1332,9 @@ CASE_STUDIES.tappyio = {
     emphasis: "complexity",
   },
   relatedCta: {
-    label: "Discuss an Operations Workflow",
-    href: messageHref("operations"),
-    service: "operations",
+    label: "Discuss a Custom Build",
+    href: messageHref("development"),
+    service: "development",
   },
 };
 

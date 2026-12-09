@@ -72,25 +72,25 @@ describe("service preselection", () => {
     const user = userEvent.setup();
     render(<ContactForm />);
     await waitFor(() => expect(serviceSelect().value).toBe("Website"));
-    await user.selectOptions(serviceSelect(), "AI automation");
-    expect(serviceSelect().value).toBe("AI automation");
+    await user.selectOptions(serviceSelect(), "AI & automation");
+    expect(serviceSelect().value).toBe("AI & automation");
   });
 });
 
 describe("progressive disclosure", () => {
-  it("hides operations questions for a product founder", async () => {
+  it("hides work questions for a product founder", async () => {
     setUrl("?service=mvp");
     render(<ContactForm />);
     await waitFor(() => expect(serviceSelect().value).toBe("MVP/product development"));
-    expect(screen.queryByLabelText(/workflow you want to fix/i)).not.toBeInTheDocument();
-    expect(screen.queryByLabelText(/business type/i)).not.toBeInTheDocument();
+    expect(screen.queryByLabelText(/automate or build/i)).not.toBeInTheDocument();
+    expect(screen.queryByLabelText(/industry/i)).not.toBeInTheDocument();
   });
 
-  it("shows operations questions for operations enquiries", async () => {
-    setUrl("?service=operations");
+  it("shows work questions for automation enquiries", async () => {
+    setUrl("?service=ai-automation");
     render(<ContactForm />);
-    await waitFor(() => expect(serviceSelect().value).toBe("Operations workflow"));
-    expect(screen.getByLabelText(/workflow you want to fix/i)).toBeInTheDocument();
+    await waitFor(() => expect(serviceSelect().value).toBe("AI & automation"));
+    expect(screen.getByLabelText(/automate or build/i)).toBeInTheDocument();
   });
 });
 
@@ -100,7 +100,7 @@ describe("submission", () => {
     fetchMock.mockResolvedValue(jsonResponse(200, { success: true }));
     const user = userEvent.setup();
     render(<ContactForm />);
-    await waitFor(() => expect(serviceSelect().value).toBe("AI automation"));
+    await waitFor(() => expect(serviceSelect().value).toBe("AI & automation"));
     await fillRequired(user);
 
     expect(screen.queryByText(CONTACT_SUCCESS_MESSAGE)).not.toBeInTheDocument();
@@ -110,12 +110,12 @@ describe("submission", () => {
     const sent = JSON.parse(fetchMock.mock.calls[0][1].body);
     expect(sent).toMatchObject({
       name: "Jane Doe",
-      service: "AI automation",
+      service: "AI & automation",
       utmSource: "linkedin",
       utmCampaign: "q4",
     });
     expect(eventsNamed("contact_form_success")).toEqual([
-      ["event", "contact_form_success", { service: "AI automation" }],
+      ["event", "contact_form_success", { service: "AI & automation" }],
     ]);
   });
 

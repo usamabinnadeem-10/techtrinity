@@ -10,14 +10,14 @@ import { USE_CASES } from "@/lib/use-cases";
 import { breadcrumbSchema, JsonLd } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Operations Software Use Cases for Inventory-Heavy Businesses",
+  title: "AI & Automation Use Cases",
   description:
-    "Custom software for inventory accuracy, manual reporting, and order workflows — built around how wholesale and distribution teams actually operate.",
+    "Where AI agents and automation pay off first: lead and enquiry handling, document processing, customer support, and reporting.",
   alternates: { canonical: "/use-cases" },
   openGraph: {
-    title: "Operations Software Use Cases — TechTrinity",
+    title: "AI & Automation Use Cases — TechTrinity",
     description:
-      "Custom software for inventory accuracy, manual reporting, and order workflows.",
+      "AI agents and automation for enquiries, documents, customer support, and reporting.",
     url: "/use-cases",
     type: "website",
   },
@@ -39,13 +39,13 @@ export default function UseCasesPage() {
           <div className="hero-rise-sm max-w-[720px] [animation-delay:0.1s]">
             <EditorialLabel>Use Cases</EditorialLabel>
             <h1 className="mt-4 font-display text-[clamp(44px,6vw,84px)] font-black leading-[0.96] tracking-[-0.04em]">
-              The operational problems{" "}
-              <em className="italic font-bold text-primary">we build around.</em>
+              The work AI and automation{" "}
+              <em className="italic font-bold text-primary">should be doing.</em>
             </h1>
             <p className="mt-7 max-w-[560px] text-[16px] font-light leading-[1.75] text-muted">
-              Custom software for inventory-heavy wholesale, distribution, and
-              multi-location businesses — built around the workflows that have
-              outgrown spreadsheets and disconnected tools.
+              Four places where AI agents and automation usually pay off first
+              — repetitive, high-volume work with clear rules for when a person
+              needs to step in.
             </p>
           </div>
         </section>
