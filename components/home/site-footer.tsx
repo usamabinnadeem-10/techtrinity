@@ -13,6 +13,7 @@ const FOOTER_LINKS: FooterLink[] = [
   { href: "/#work", label: "Work" },
   { href: "/services", label: "Services" },
   { href: "/use-cases", label: "Use Cases" },
+  { href: "/wholesale", label: "For wholesalers" },
   { href: "/about", label: "About" },
   { href: "/blog", label: "Blog" },
   { href: "/contact", label: "Contact" },

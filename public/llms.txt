@@ -27,6 +27,7 @@ How engagements work:
 * [Home](https://www.techtrinity.ai/): AI & automation positioning, the three service lines, what we automate, where to start, how engagements work, engineering proof, team, and FAQ.
 * [Services](https://www.techtrinity.ai/services): The three service lines — AI & automation, development, and staff augmentation.
 * [Use Cases](https://www.techtrinity.ai/use-cases): Where AI and automation pay off first: enquiries, documents, customer support, and reporting.
+* [For Wholesalers](https://www.techtrinity.ai/wholesale): Order, stock, and invoicing systems for owner-led wholesalers, one job at a time for a fixed price agreed before work starts.
 * [About](https://www.techtrinity.ai/about): Founder story, team, working principles, and engineering background.
 * [Contact](https://www.techtrinity.ai/contact): Book a free 30-minute automation call or send a message.
 
